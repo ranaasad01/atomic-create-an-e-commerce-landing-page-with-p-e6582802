@@ -17,7 +17,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Sparkles className="w-6 h-6 text-red-400" />
               <span className="text-white font-bold text-xl">
-                Nova<span className="text-red-400">Shop</span>
+                Ali's<span className="text-red-400"> shop</span>
               </span>
             </Link>
             <p className="text-sm leading-relaxed mb-6 max-w-xs">
@@ -68,7 +68,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs">
-            &copy; {new Date().getFullYear()} NovaShop. All rights reserved.
+            &copy; {new Date().getFullYear()} Ali's shop. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

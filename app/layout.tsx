@@ -6,7 +6,7 @@ import { CartProvider } from "@/context/CartContext";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "NovaShop — Premium Products at Unbeatable Prices",
+  title: "Ali's Shop — Premium Products at Unbeatable Prices",
   description:
     "Discover the latest electronics, fashion, accessories, and home essentials. Free shipping on orders over $50.",
 };

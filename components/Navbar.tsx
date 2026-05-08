@@ -28,7 +28,7 @@ export default function Navbar({ onSearch, searchValue = "" }: NavbarProps) {
           <Link href="/" className="flex items-center gap-2 flex-shrink-0">
             <Sparkles className="w-6 h-6 text-[#e94560]" />
             <span className="text-white font-bold text-xl tracking-tight">
-              Nova<span className="text-[#e94560]">Shop</span>
+              Ali's<span className="text-[#e94560]"> Shop</span>
             </span>
           </Link>
 
